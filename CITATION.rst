@@ -9,7 +9,7 @@ Citing in Publications
 
 Please add the following line within your methods, conclusion or acknowledgements sections:
 
-   *This research used version X.Y.Z (software citation) of the gdctb tps Instrument open source
+   *This research used version X.Y.Z (software citation) of the gdc tps Instrument open source
    software package (paper citation).*
 
 The software citation should be the specific Zenodo DOI for the version used in your work.

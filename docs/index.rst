@@ -1,7 +1,7 @@
 Documentation
 -------------
 
-This is the documentation for gdctb tps.
+This is the documentation for gdc tps.
 
 .. toctree::
    :maxdepth: 2

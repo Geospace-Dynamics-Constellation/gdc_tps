@@ -4,6 +4,6 @@
 API Reference
 *************
 
-.. automodapi:: gdctb_tps
-.. automodapi:: gdctb_tps.calibration.calibration
-.. automodapi:: gdctb_tps.io.file_tools
+.. automodapi:: gdc_tps
+.. automodapi:: gdc_tps.calibration.calibration
+.. automodapi:: gdc_tps.io.file_tools

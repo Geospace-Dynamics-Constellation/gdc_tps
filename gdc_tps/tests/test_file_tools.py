@@ -1,4 +1,4 @@
-from gdctb_tps.io.file_tools import read_file
+from gdc_tps.io.file_tools import read_file
 
 
 def test_read_file():

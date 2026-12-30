@@ -22,9 +22,9 @@ __all__ = [
 
 class tpsWarning(Warning):
     """
-    The base warning class from which all GDCTB TPS warnings should inherit.
+    The base warning class from which all GDC TPS warnings should inherit.
 
-    Any warning inheriting from this class is handled by the GDCTB TPS
+    Any warning inheriting from this class is handled by the GDC TPS
     logger. This warning should not be issued in normal code. Use
     "tpsUserWarning" instead or a specific sub-class.
     """
@@ -32,7 +32,7 @@ class tpsWarning(Warning):
 
 class tpsUserWarning(UserWarning, tpsWarning):
     """
-    The primary warning class for GDCTB TPS.
+    The primary warning class for GDC TPS.
 
     Use this if you do not need a specific type of warning.
     """

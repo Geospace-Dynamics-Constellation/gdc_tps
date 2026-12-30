@@ -12,28 +12,28 @@ Overview
     * - build status
       - |testing| |codestyle| |coverage|
 
-.. |docs| image:: https://github.com/GDC-Trailblazer/gdctb_tps/actions/workflows/docs.yml/badge.svg
-    :target: https://github.com/GDC-Trailblazer/gdctb_tps/actions/workflows/docs.yml
+.. |docs| image:: https://github.com/Geospace-Dynamics-Constellation/gdc_tps/actions/workflows/docs.yml/badge.svg
+    :target: https://github.com/Geospace-Dynamics-Constellation/gdc_tps/actions/workflows/docs.yml
     :alt: Documentation Build Status
 
-.. |testing| image:: https://github.com/GDC-Trailblazer/gdctb_tps/actions/workflows/testing.yml/badge.svg
-    :target: https://github.com/GDC-Trailblazer/gdctb_tps/actions/workflows/testing.yml
+.. |testing| image:: https://github.com/Geospace-Dynamics-Constellation/gdc_tps/actions/workflows/testing.yml/badge.svg
+    :target: https://github.com/Geospace-Dynamics-Constellation/gdc_tps/actions/workflows/testing.yml
     :alt: Build Status
 
-.. |coverage| image:: https://codecov.io/gh/GDC-Trailblazer/gdctb_tps/branch/main/graph/badge.svg?token=PSEF942JD2 
-    :target: https://codecov.io/gh/GDC-Trailblazer/gdctb_tps
+.. |coverage| image:: https://codecov.io/gh/Geospace-Dynamics-Constellation/gdc_tps/branch/main/graph/badge.svg?token=PSEF942JD2 
+    :target: https://codecov.io/gh/Geospace-Dynamics-Constellation/gdc_tps
 
-.. |codestyle| image:: https://github.com/GDC-Trailblazer/gdctb_tps/actions/workflows/codestyle.yml/badge.svg
-    :target: https://github.com/GDC-Trailblazer/gdctb_tps/actions/workflows/codestyle.yml
+.. |codestyle| image:: https://github.com/Geospace-Dynamics-Constellation/gdc_tps/actions/workflows/codestyle.yml/badge.svg
+    :target: https://github.com/Geospace-Dynamics-Constellation/gdc_tps/actions/workflows/codestyle.yml
     :alt: Codestyle and linting using flake8
 
-.. |readthedocs| image:: https://readthedocs.org/projects/gdctb-cape-eea/badge/?version=latest
-    :target: https://gdctb-cape-eea.readthedocs.io/en/latest/?badge=latest
+.. |readthedocs| image:: https://readthedocs.org/projects/gdc-cape-eea/badge/?version=latest
+    :target: https://gdc-cape-eea.readthedocs.io/en/latest/?badge=latest
     :alt: Documentation Status
 
 .. end-badges
 
-A Python package to process and analyze data from GDCTB TPS.
+A Python package to process and analyze data from GDC TPS.
 
 Contributing
 ------------

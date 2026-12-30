@@ -13,4 +13,4 @@ to capture them, and to send them to a file.
 
 All messages use this logging facility which is based
 on the Python `logging` module rather than print statements
-which will save the messages to a local file called ``gdctb_tps.log``.
+which will save the messages to a local file called ``gdc_tps.log``.

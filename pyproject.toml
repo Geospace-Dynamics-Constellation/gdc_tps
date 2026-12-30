@@ -5,8 +5,8 @@ requires = ["setuptools>=77.0.0",
 build-backend = 'setuptools.build_meta'
 
 [project]
-name = "gdctb_tps"
-description = "A Python package to process and analyze data from the gdctb tps instrument."
+name = "gdc_tps"
+description = "A Python package to process and analyze data from the gdc tps instrument."
 readme = "README.rst"
 dynamic = ["version"]
 authors = [{name = "Andrew Robbertz", email="andrew.l.robbertz@nasa.gov"}]
@@ -32,7 +32,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-  "gdctb_tps[docs,test,style]"
+  "gdc_tps[docs,test,style]"
 ]
 
 docs = [
@@ -51,17 +51,17 @@ test = [
 style = ['ruff']
 
 [tool.setuptools.package-data]
-"gdctb_tps.data" = ["**"]
+"gdc_tps.data" = ["**"]
 
 [tool.setuptools.packages.find]
-include = ["gdctb_tps**"]
+include = ["gdc_tps**"]
 
 [tool.setuptools_scm]
-write_to = "gdctb_tps/_version.py"
+write_to = "gdc_tps/_version.py"
 
 [tool.pytest.ini_options]
 testpaths = [
-   "gdctb_tps/tests",
+   "gdc_tps/tests",
    "docs"
 ]
 doctest_plus = "enabled"
@@ -70,19 +70,19 @@ addopts = "--doctest-rst"
 
 [tool.coverage.run]
 omit = [
-  'gdctb_tps/__init*',
-  'gdctb_tps/conftest.py',
-  'gdctb_tps/*setup_package*',
-  'gdctb_tps/tests/*',
-  'gdctb_tps/*/tests/*',
-  'gdctb_tps/extern/*',
-  'gdctb_tps/version*',
-  '*/gdctb_tps/__init*',
-  '*/gdctb_tps/conftest.py',
-  '*/gdctb_tps/*setup_package*',
-  '*/gdctb_tps/tests/*',
-  '*/gdctb_tps/*/tests/*',
-  '*/gdctb_tps/extern/*',
-  '*/gdctb_tps/version*',
+  'gdc_tps/__init*',
+  'gdc_tps/conftest.py',
+  'gdc_tps/*setup_package*',
+  'gdc_tps/tests/*',
+  'gdc_tps/*/tests/*',
+  'gdc_tps/extern/*',
+  'gdc_tps/version*',
+  '*/gdc_tps/__init*',
+  '*/gdc_tps/conftest.py',
+  '*/gdc_tps/*setup_package*',
+  '*/gdc_tps/tests/*',
+  '*/gdc_tps/*/tests/*',
+  '*/gdc_tps/extern/*',
+  '*/gdc_tps/version*',
 ]
 

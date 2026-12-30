@@ -10,12 +10,12 @@ import sys
 sys.path.insert(0, os.path.abspath(".."))
 # -- Project information -----------------------------------------------------
 
-project = "gdctb_tps"
+project = "gdc_tps"
 copyright = ""
-author = "The gdctb tps Team"
+author = "The gdc tps Team"
 
 # The full version, including alpha/beta/rc tags
-from gdctb_tps import __version__
+from gdc_tps import __version__
 
 release = __version__
 is_development = ".dev" in __version__
@@ -107,21 +107,21 @@ html_theme = "pydata_sphinx_theme"
 # so a file named "default.css" will overwrite the builtin "default.css".
 html_static_path = ["_static"]
 
-html_logo = "logo/gdctb_logo.png"
+html_logo = "logo/gdc_logo.png"
 html_favicon = "logo/favicon.ico"
 # html_css_files = [
 #    "css/custom.css",
 # ]
 html_theme_options = {
-    "announcement": "This package is under active development.  If you'd like to contribute, check out our <a href='https://github.com/GDC-Trailblazer/gdctb_tps'>GitHub repository</a>.",
+    "announcement": "This package is under active development.  If you'd like to contribute, check out our <a href='https://github.com/Geospace-Dynamics-Constellation/gdc_tps'>GitHub repository</a>.",
     "use_edit_page_button": True,
     "back_to_top_button": True,
 }
 
 html_context = {
     "display_github": True,
-    "github_user": "gdctb",
-    "github_repo": "gdctb_tps",
+    "github_user": "gdc",
+    "github_repo": "gdc_tps",
     "github_version": "main",
     "conf_py_path": "/docs/",
 }

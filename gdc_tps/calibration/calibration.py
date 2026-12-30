@@ -7,7 +7,7 @@ from pathlib import Path
 
 from astropy.time import Time
 
-from gdctb_tps import log
+from gdc_tps import log
 
 __all__ = [
     "calibrate_file",
@@ -24,13 +24,13 @@ def process_file(data_filename: Path) -> list[Path | None]:
 
     Parameters
     ----------
-    data_filename: Path
-        Fully specificied filename of an input file
+    data_filename: `pathlib.Path`
+        Fully specificied filename of an input file.
 
     Returns
     -------
-    output_files: List[Union[Path, None]]
-        Fully specificied filenames for the output files.
+    output_files: list of `pathlib.Path`
+        Fully specificied filenames for the output CDF files.
 
     Notes
     -----
